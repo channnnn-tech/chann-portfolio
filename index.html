@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aye Chan Theint | Graphic Designer · Marketing &amp; Visual Communications</title>
-<meta name="description" content="Portfolio of Aye Chan Theint, a graphic designer in Toronto seeking a marketing and graphic design co-op: social media and LinkedIn graphics, presentations, posters and print, brand consistency, video and animation. Adobe Illustrator, Photoshop, InDesign, Canva, PowerPoint.">
+<meta name="description" content="Portfolio of Aye Chan Theint (Chann), a graphic and multimedia designer in Toronto: social media and LinkedIn campaigns, brand identity, print, motion and UI/UX. Adobe Illustrator, Photoshop, InDesign, After Effects, Figma.">
 
 <!-- Fonts: the same three families used in the portfolio PDF -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -319,7 +319,7 @@ main{position:relative}
 /* Washi-tape labels on section titles */
 .section-head > .label,.tape{display:inline-block;align-self:flex-start;background:var(--blue);color:var(--ink);padding:6px 16px;transform:rotate(-3deg);
   clip-path:polygon(0 8%,4% 0,8% 10%,12% 0,100% 0,96% 12%,100% 25%,96% 40%,100% 55%,96% 70%,100% 85%,96% 100%,0 100%,4% 85%,0 70%,4% 55%,0 40%,4% 25%);box-shadow:0 2px 0 rgba(0,0,0,.04)}
-#print-motion .section-head > .label{background:var(--pink)}
+#more-work .section-head > .label{background:var(--pink)}
 #case-study .section-head > .label{background:var(--mint)}
 #tools .section-head > .label{background:var(--butter)}
 /* Googly eyes (follow the cursor) */
@@ -500,6 +500,9 @@ body.cs-lock{overflow:hidden}
 .modal-media .thumbs button{flex:none}
 
 .work-role{margin:-4px 0 0;font-size:14px;color:var(--ink-soft)}.work-role b{font-weight:600;color:var(--red)}
+.work-tools{margin:-6px 0 0;font-size:13px;color:var(--ink-soft);font-family:'IBM Plex Mono',monospace}.work-tools b{font-weight:500;color:var(--red)}
+#more-work .cards{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:860px){#more-work .cards{grid-template-columns:1fr}}
+#work .cs-open{grid-column:1/-1}
 
 .ai-note{font-family:var(--mono);font-size:12px;letter-spacing:.03em;color:var(--ink-soft);margin-top:6px}
 </style>
@@ -515,9 +518,8 @@ body.cs-lock{overflow:hidden}
     </button>
     <ul class="nav-links" id="nav-links">
       <li><a href="#about">About</a></li>
-      <li><a href="#work">Client work</a></li>
-      <li><a href="#print-motion">Print &amp; Motion</a></li>
-      <li><a href="#case-study">UI/UX</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#more-work">More work</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -578,11 +580,11 @@ body.cs-lock{overflow:hidden}
         <span class="bring-k">Social media &amp; LinkedIn graphics</span>
         <span class="bring-v">Posts, ads, LinkedIn graphics and carousels, and countdown campaigns for Lat Twae Education, Creative Coder Myanmar and Big Bee's agency clients.</span>
         <span class="bring-go">See client work →</span></a>
-      <a class="bring-card reveal" href="#print-motion" style="--c:var(--pink)">
+      <a class="bring-card reveal" href="#more-work" style="--c:var(--pink)">
         <span class="bring-k">Print, posters &amp; presentations</span>
         <span class="bring-v">Brochures, posters and flyers set up in InDesign and Illustrator, and branded presentations in PowerPoint.</span>
         <span class="bring-go">See the brochure →</span></a>
-      <a class="bring-card reveal" href="#print-motion" style="--c:var(--lilac)">
+      <a class="bring-card reveal" href="#more-work" style="--c:var(--lilac)">
         <span class="bring-k">Motion and video</span>
         <span class="bring-v">Simple video edits, logo animations and Instagram stories in Premiere Pro and After Effects.</span>
         <span class="bring-go">Watch the motion →</span></a>
@@ -681,9 +683,9 @@ body.cs-lock{overflow:hidden}
 <section id="work" class="section" aria-labelledby="work-title" style="padding-top:24px">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="label">Client work</p>
-      <h2 id="work-title" style="margin:0;display:flex;flex-direction:column"><span class="script">Selected</span><span class="title-sans">client projects</span></h2>
-      <p>Social campaigns and marketing design for education, tech and business brands, always inside each client’s own brand. Click a project to see more.</p>
+      <p class="label">Selected work · 6 projects</p>
+      <h2 id="work-title" style="margin:0;display:flex;flex-direction:column"><span class="script">Selected</span><span class="title-sans">work</span></h2>
+      <p>My six strongest projects: four client campaigns for education and tech brands, a logo and brand identity, and a UI/UX case study. Click a project to see more.</p>
     </div>
     <div class="cards">
       <!-- Each card opens the lightbox. Its images and text live in the PROJECTS list in the script below. -->
@@ -695,8 +697,9 @@ body.cs-lock{overflow:hidden}
           <img class="front" src="images/lattwae-1.jpg" alt="" loading="lazy" style="--x:0%;--y:0%;--r:0deg;--hx:0%;--hy:-4%;--hr:-2deg">
           <span class="cover-tag">6 social posts</span>
         </div>
-        <div><p class="label">Client work 01</p><h3>Lat Twae Education</h3></div>
+        <div><p class="label">Featured 01 · Client</p><h3>Lat Twae Education</h3></div>
         <p class="work-role"><b>Role:</b> Graphic designer · social media</p>
+        <p class="work-tools"><b>Tools:</b> Illustrator · Photoshop · Figma</p>
         <p>EdTech social campaigns built around one illustrated character.</p>
         <span class="more">View project →</span>
       </button>
@@ -708,8 +711,9 @@ body.cs-lock{overflow:hidden}
           <img class="front" src="images/ccm-01.jpg" alt="" loading="lazy" style="--x:0%;--y:0%;--r:0deg;--hx:0%;--hy:-4%;--hr:-2deg">
           <span class="cover-tag">13 campaign designs</span>
         </div>
-        <div><p class="label">Client work 02</p><h3>Creative Coder Myanmar</h3></div>
+        <div><p class="label">Featured 02 · Client</p><h3>Creative Coder Myanmar</h3></div>
         <p class="work-role"><b>Role:</b> Junior graphic designer · social campaigns</p>
+        <p class="work-tools"><b>Tools:</b> Illustrator · Photoshop · Figma</p>
         <p>Course banners and countdown campaigns for a coding bootcamp.</p>
         <span class="more">View project →</span>
       </button>
@@ -721,8 +725,9 @@ body.cs-lock{overflow:hidden}
           <img class="front" src="images/educare-1.jpg" alt="" loading="lazy" style="--x:0%;--y:0%;--r:0deg;--hx:0%;--hy:-4%;--hr:-2deg">
           <span class="cover-tag">3 ads + web banner</span>
         </div>
-        <div><p class="label">Client work 03 · via Orion Vale</p><h3>EduCare</h3></div>
+        <div><p class="label">Featured 03 · Client via Orion Vale</p><h3>EduCare</h3></div>
         <p class="work-role"><b>Role:</b> Freelance graphic designer at Orion Vale · ads and web banner</p>
+        <p class="work-tools"><b>Tools:</b> Photoshop · Illustrator · InDesign</p>
         <p>Study-abroad ads and a website banner for an education agency.</p>
         <span class="more">View project →</span>
       </button>
@@ -734,23 +739,11 @@ body.cs-lock{overflow:hidden}
           <img class="front" src="images/techup-1.jpg" alt="" loading="lazy" style="--x:0%;--y:0%;--r:0deg;--hx:0%;--hy:-4%;--hr:-2deg">
           <span class="cover-tag">5 social posts</span>
         </div>
-        <div><p class="label">Client work 04</p><h3>Tech Up</h3></div>
+        <div><p class="label">Featured 04 · Client</p><h3>Tech Up</h3></div>
         <p class="work-role"><b>Role:</b> Graphic designer · brand and social posts</p>
+        <p class="work-tools"><b>Tools:</b> Illustrator · Photoshop · Figma</p>
         <p>Brand posts and service graphics for a web-development agency.</p>
         <span class="more">View project →</span>
-      </button>
-      <!-- Practice album: self-initiated education ads (not client work) -->
-      <button class="card wide-card reveal" data-project="practice" aria-haspopup="dialog">
-        <div class="cover fan" style="--c:var(--mint)">
-          <img src="images/practice-2.jpg" alt="" loading="lazy" style="--x:-42%;--y:4%;--r:-11deg;--hx:-62%;--hy:6%;--hr:-15deg">
-          <img src="images/practice-3.jpg" alt="" loading="lazy" style="--x:42%;--y:4%;--r:11deg;--hx:62%;--hy:6%;--hr:15deg">
-          <img class="front" src="images/practice-1.jpg" alt="" loading="lazy" style="--x:0%;--y:0%;--r:0deg;--hx:0%;--hy:-4%;--hr:-2deg">
-          <span class="cover-tag">5 practice designs</span>
-        </div>
-        <div class="wide-text"><div><p class="label">Practice · Self-initiated</p><h3>Personal &amp; practice work</h3></div>
-        <p class="work-role"><b>Role:</b> Designer · self-initiated</p>
-        <p>Education ads, a fashion poster and a perfume poster, made to practise layout, hierarchy and type.</p>
-        <span class="more">View project →</span></div>
       </button>
       <!-- Logo album: original logo file, brand board and mockups -->
       <button class="card wide-card reveal" data-project="logo" aria-haspopup="dialog">
@@ -759,26 +752,58 @@ body.cs-lock{overflow:hidden}
           <img class="front" src="images/logo-momo-board.jpg" alt="" loading="lazy" style="--x:12%;--y:0%;--r:3deg;--hx:22%;--hy:-4%;--hr:5deg;object-position:top">
           <span class="cover-tag">Logo · brand board · motion · guidelines</span>
         </div>
-        <div class="wide-text"><div><p class="label">Logo design · Self-initiated</p><h3>Momo Pet Shop</h3></div>
+        <div class="wide-text"><div><p class="label">Featured 05 · Logo, self-initiated</p><h3>Momo Pet Shop</h3></div>
         <p class="work-role"><b>Role:</b> Logo and brand designer · self-initiated</p>
+        <p class="work-tools"><b>Tools:</b> Illustrator · Photoshop · Figma · AI-assisted tools</p>
         <p>A logo mark for a pet shop, with a brand board, a logo reveal animation and 9 pages of brand guidelines.</p>
         <p class="ai-note">The logo is my own design; the brand board, guidelines and animation were explored with AI-assisted tools.</p>
         <span class="more">View project →</span></div>
+      </button>
+      <!-- Opens the full case study in a panel -->
+      <button class="card cs-open reveal" id="cs-open" data-anchor="case-study" aria-haspopup="dialog" aria-controls="cs-panel">
+        <!-- IMAGE: Matcha Haus screens, e.g. images/matcha-desktop.jpg + phone screens -->
+        <div class="cover cs-cover" style="--c:var(--mint)">
+          <img src="images/matcha-desktop.jpg" alt="" loading="lazy" style="--x:-14%;--y:-4%;--r:-3deg;--hx:-22%;--hy:-6%;--hr:-5deg">
+          <img class="tall" src="images/matcha-mobile-menu.jpg" alt="" loading="lazy" style="--x:150%;--y:8%;--r:7deg;--hx:190%;--hy:6%;--hr:11deg">
+          <img class="front tall" src="images/matcha-mobile.jpg" alt="" loading="lazy" style="--x:70%;--y:12%;--r:-4deg;--hx:88%;--hy:8%;--hr:-7deg">
+          <span class="cover-tag">Case study · 6 steps + prototype</span>
+        </div>
+        <div class="cs-text">
+          <div><p class="label">Featured 06 · UI/UX concept</p><h3>Matcha Haus ordering app</h3></div>
+          <p class="work-role"><b>Role:</b> UI/UX designer · research to prototype</p>
+        <p class="work-tools"><b>Tools:</b> Figma · AI-assisted tools</p>
+          <p>A warm landing page and mobile ordering flow for a neighbourhood matcha café. Research, sitemap, sketches, wireframes, final screens and a clickable prototype.</p>
+          <p class="ai-note">Concept project explored with AI-assisted tools.</p>
+          <span class="more">Read case study →</span>
+        </div>
       </button>
     </div>
   </div>
 </section>
 
-<!-- ================= PRINT & MOTION ================= -->
-<section id="print-motion" class="section" aria-labelledby="pm-title" style="padding-top:24px">
+<!-- ================= MORE WORK ================= -->
+<section id="more-work" class="section" aria-labelledby="more-title" style="padding-top:24px">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="label">Print &amp; Motion · Matcha Haus</p>
-      <h2 id="pm-title" style="margin:0;display:flex;flex-direction:column"><span class="script">Print</span><span class="title-sans">&amp; motion</span></h2>
-      <p>A bifold take-away brochure, a logo reveal and an Instagram story for Matcha Haus, a café brand concept.</p>
-      <p class="ai-note">Concept project explored with AI-assisted tools.</p>
+      <p class="label">More work</p>
+      <h2 id="more-title" style="margin:0;display:flex;flex-direction:column"><span class="script">More</span><span class="title-sans">work</span></h2>
+      <p>Practice pieces and concept projects in print and motion.</p>
     </div>
-    <div class="cards" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+    <div class="cards">
+      <!-- Practice album: self-initiated education ads (not client work) -->
+      <button class="card reveal" data-project="practice" aria-haspopup="dialog">
+        <div class="cover fan" style="--c:var(--mint)">
+          <img src="images/practice-2.jpg" alt="" loading="lazy" style="--x:-42%;--y:4%;--r:-11deg;--hx:-62%;--hy:6%;--hr:-15deg">
+          <img src="images/practice-3.jpg" alt="" loading="lazy" style="--x:42%;--y:4%;--r:11deg;--hx:62%;--hy:6%;--hr:15deg">
+          <img class="front" src="images/practice-1.jpg" alt="" loading="lazy" style="--x:0%;--y:0%;--r:0deg;--hx:0%;--hy:-4%;--hr:-2deg">
+          <span class="cover-tag">5 practice designs</span>
+        </div>
+        <div><p class="label">More work · Practice</p><h3>Personal &amp; practice work</h3></div>
+        <p class="work-role"><b>Role:</b> Designer · self-initiated</p>
+        <p class="work-tools"><b>Tools:</b> Illustrator · Photoshop · Figma</p>
+        <p>Education ads, a fashion poster and a perfume poster, made to practise layout, hierarchy and type.</p>
+        <span class="more">View project →</span>
+      </button>
       <button class="card reveal" data-project="brochure" aria-haspopup="dialog">
         <!-- IMAGE: brochure mockup, e.g. images/brochure-outside.jpg -->
         <div class="cover pair" style="--c:var(--butter)">
@@ -786,9 +811,11 @@ body.cs-lock{overflow:hidden}
           <img class="front" src="images/brochure-outside.jpg" alt="" loading="lazy" style="--x:-16%;--y:-8%;--r:-5deg;--hx:-28%;--hy:-10%;--hr:-8deg">
           <span class="cover-tag">Bifold · outside + inside</span>
         </div>
-        <div><p class="label">Print · Concept</p><h3>Matcha Haus brochure</h3></div>
+        <div><p class="label">More work · Print concept</p><h3>Matcha Haus brochure</h3></div>
         <p class="work-role"><b>Role:</b> Designer · concept, layout and print setup</p>
+        <p class="work-tools"><b>Tools:</b> InDesign · Illustrator · AI-assisted tools</p>
         <p>Bifold, 11 × 8.5 in, folds to 5.5 × 8.5 in. Menu, story, offer and QR code.</p>
+        <p class="ai-note">Concept project explored with AI-assisted tools.</p>
         <span class="more">View project →</span>
       </button>
       <button class="card reveal" data-project="motion" aria-haspopup="dialog">
@@ -799,40 +826,12 @@ body.cs-lock{overflow:hidden}
           <span class="cover-play" aria-hidden="true">▶</span>
           <span class="cover-tag">2 videos</span>
         </div>
-        <div><p class="label">Motion · Concept</p><h3>Logo reveal &amp; story</h3></div>
+        <div><p class="label">More work · Motion concept</p><h3>Logo reveal &amp; story</h3></div>
         <p class="work-role"><b>Role:</b> Motion designer · animation and editing</p>
+        <p class="work-tools"><b>Tools:</b> After Effects · Premiere Pro · AI-assisted tools</p>
         <p>A 4.5 s logo reveal (16:9) and a 5 s Instagram story (9:16).</p>
+        <p class="ai-note">Concept project explored with AI-assisted tools.</p>
         <span class="more">Watch →</span>
-      </button>
-    </div>
-  </div>
-</section>
-
-<!-- ================= UI/UX CASE STUDY ================= -->
-<section id="case-study" class="section" aria-labelledby="cs-title" style="padding-top:24px">
-  <div class="wrap">
-   <div class="section-head reveal">
-      <p class="label">UI/UX</p>
-      <h2 id="cs-title" style="margin:0;display:flex;flex-direction:column"><span class="script">Case</span><span class="title-sans">study</span></h2>
-      <p>One project, from research to a working prototype.</p>
-      <p class="ai-note">Concept project explored with AI-assisted tools.</p>
-    </div>
-    <div class="cards" style="grid-template-columns:minmax(0,1fr)">
-      <!-- Opens the full case study in a panel -->
-      <button class="card cs-open reveal" id="cs-open" aria-haspopup="dialog" aria-controls="cs-panel">
-        <!-- IMAGE: Matcha Haus screens, e.g. images/matcha-desktop.jpg + phone screens -->
-        <div class="cover cs-cover" style="--c:var(--mint)">
-          <img src="images/matcha-desktop.jpg" alt="" loading="lazy" style="--x:-14%;--y:-4%;--r:-3deg;--hx:-22%;--hy:-6%;--hr:-5deg">
-          <img class="tall" src="images/matcha-mobile-menu.jpg" alt="" loading="lazy" style="--x:150%;--y:8%;--r:7deg;--hx:190%;--hy:6%;--hr:11deg">
-          <img class="front tall" src="images/matcha-mobile.jpg" alt="" loading="lazy" style="--x:70%;--y:12%;--r:-4deg;--hx:88%;--hy:8%;--hr:-7deg">
-          <span class="cover-tag">Case study · 6 steps + prototype</span>
-        </div>
-        <div class="cs-text">
-          <div><p class="label">UI/UX · Concept project</p><h3>Matcha Haus ordering app</h3></div>
-          <p class="work-role"><b>Role:</b> UI/UX designer · research to prototype</p>
-          <p>A warm landing page and mobile ordering flow for a neighbourhood matcha café. Research, sitemap, sketches, wireframes, final screens and a clickable prototype.</p>
-          <span class="more">Read case study →</span>
-        </div>
       </button>
     </div>
   </div>
@@ -1237,7 +1236,7 @@ menuBtn.addEventListener('click', () => {
 });
 
 /* Highlight the tab for the section on screen */
-const sections = ['about', 'work', 'print-motion', 'case-study', 'contact'].map(id => document.getElementById(id));
+const sections = ['about', 'work', 'more-work', 'contact'].map(id => document.getElementById(id));
 const tabObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
